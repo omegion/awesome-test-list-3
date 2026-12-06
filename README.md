@@ -10,6 +10,7 @@ A small list of tools for building and shipping websites.
 ## App tools
 
 - [Capacitor](https://capacitorjs.com) - Turn a web app into a native app.
+- [Appfly](https://appfly.dev) - Prepare assets for app releases and draft and translate store listings.
 - [PWABuilder](https://www.pwabuilder.com) - Package a web app for app stores.
 
 ## Contributing
